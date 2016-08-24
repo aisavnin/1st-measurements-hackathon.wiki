@@ -1,0 +1,7 @@
+Welcome to the 1st-measurements-hackathon wiki!
+
+[[Расписание]]
+[[Правила проведения]]
+[[Источники данных]]
+
+
