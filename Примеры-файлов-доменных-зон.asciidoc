@@ -1,0 +1,36 @@
+---- 
+moscow. 3600    in      soa     a.dns.flexireg.ru.      dns-team@flexireg.net.  650198416
+       86400   14400   2592000 3600
+ moscow. 3600    in      rrsig   soa     8       1       3600    20160924230718  20160825230718  7113    moscow. qGNzbseJPOiXqzvd59i8dKbJLxRkLX9GOZ1u3/S2v42QQLp0/LfydN7HR0hRrihrKONawxI1N41KdlZJkyoA7+7k3QBxMPan66NOlWk16xCKFFMTdOyWp1BJ/k4E6fhkn7PsG6INIc953Up6H3y9qvhvDo+csjp1R2yf3uLGGE8=
+ moscow. 3600    in      ns      a.dns.flexireg.ru.
+ moscow. 3600    in      ns      b.dns.flexireg.net.
+ moscow. 3600    in      ns      c.dns.flexireg.org.
+moscow. 3600    in      ns      d.dns.flexireg.domains.
+moscow. 3600    in      rrsig   ns      8       1       3600    20160922053718  2016082305
+3718  7113    moscow. lol134VVbDeCW6nV9HuCfbTdDrsGu/QH9rAbju7Z3DED9s3S3VTA0aDQLaRg+/58xD1e
+pfCcvo51IdeQM7wSTnU8WWwOJLZ+locR92v9ephjCdbuwMdmQELYvFkJISjsftWsiNx67c1zB5SLuHuZYmt+25AE0H
+HPNweXvv+trj0=
+moscow. 3600    in      dnskey  256     3       8       AwEAAeACY9S9h1jdYnilGBdlSFCRebINGo
+aZr6aystkJO6WJpYTo3NjKIK/0Nsc9uTp3PKFCC/afCBxXErySryWIYIFWal6L9FGnEv5N/GbKSb1tQnAPFtKZeUn4
+6qlwV6LDQGPnmB/A+mYXQ3hjv1Tsk5oAcqIs/+ITg0H7Mpto79eH
+moscow. 3600    in      dnskey  257     3       8       AwEAAaOAVYmT6bExJcMwnzlVtWueI+VJl3
+HvQ/LYAm3N5irjWn0NjfaxityJgmYWejbZrYk4lME892O4on1Z5xeAg8LB5f/Y9025RM5cBDrJE46z2l+Whf1x5DWL
+uLZs1E99zKd3apAeRi3dhQw/8Ex70XjCzAJzvKkHdAWCqtBiJ/h5gq3iiMm0b84NEqKIyZLf732/HqD1b+vjrpijDx
+nF3tcMMcSoavRO+dySCVIwOMqWlzIbQemLPbNA5rdQYSSltU8Nh7leKT/CVByY1O+uXUa9oZG/2ciGEiA/1K5kAwzc
+8SVKYayr9Tz3/3Jh4y8wp5OYN0jSHNGnrOYq95Wh7xE=
+moscow. 3600    in      rrsig   dnskey  8       1       3600    20160924230718  2016082523
+0718  19819   moscow. kqBnhDC85GFShgAk206iuOg632gR+hEVJO1vht06IFIum2/69KmBnJCs4BDOJft3odBE
+YCfBluTMg5bmLO66voEifKaiUYbinVcOar3Y8h5jbGr002XggsMNufgRlkmHHCVAAHFgJkACHq4s17fY6r9PpkZk/6
+TInlWvqpfZ+JajgQ5o+YjR+7JoBaafzrhJgAVJYcd1JlHfNflBpf8dAuQJgWzI3QxvqDNOfixUQNuw8tQdm4VspOhk
+aRTV6JZ0W/z/tiP7blBD1Kw0UOVWEVltFcLY6y+1qIxvWi2VcHxFXch8UNSn2qoncL96xKE1S+z5X5Jrtq2ydGN8U4
+0KnQ==
+moscow. 0       in      nsec3param      1       0       10      00ff
+moscow. 0       in      rrsig   nsec3param      8       1       0       20160922053718  20
+160823053718  7113    moscow. eScjEKNFB4MN5xKzVlqCrJIoFo/MiEPIV1cE8Ar7dehqmlXCl5vFB7yOAZKC
+0kwOSM6q5ix9ysmmEgWyIBg/2vRGQ66QJD+M7wn8uDVAJ74h7jyPYA58/iKXE2naRFFnOtmH7LqJUdRTmNkIg2tAvg
+iCrOhSgpkhrENxQNzPGjs=
+
+1marka.moscow.  3600    in      ns      dns2.yandex.net.
+1marka.moscow.  3600    in      ns      1marka.moscow.
+1marka.moscow.  3600    in      a       138.201.27.23
+----
